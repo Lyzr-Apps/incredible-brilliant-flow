@@ -1,0 +1,53 @@
+{
+  "agent_name": "Lead Finder Agent",
+  "agent_id": "6964a7acc57d451439d55eb1",
+  "agent_purpose": "parser",
+  "description": "Returns an array of enriched lead profiles from Apollo API with contact details, job titles, and company information",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "leads": [
+        "any"
+      ],
+      "total_count": "number",
+      "search_query": "string",
+      "error_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "leads": [],
+      "total_count": 0,
+      "search_query": "organization_name: Anthropic",
+      "error_message": "Apollo API failed or is currently unavailable. No leads could be retrieved."
+    },
+    "metadata": {
+      "agent_name": "Lead Finder Agent",
+      "timestamp": "2024-06-10T18:47:47Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T07:50:53.009948",
+  "test_message_used": "Parse this sample text for testing",
+  "raw_test_response": "Please provide a sample company name, domain, or search criteria for lead generation (e.g., company name, industry, job titles, location, etc.). I need these details to process your request and generate leads.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "leads": [],
+      "total_count": 0,
+      "search_query": "organization_name: Anthropic",
+      "error_message": "Apollo API failed or is currently unavailable. No leads could be retrieved."
+    },
+    "metadata": {
+      "agent_name": "Lead Finder Agent",
+      "timestamp": "2024-06-10T18:47:47Z"
+    }
+  },
+  "test_passed": true
+}

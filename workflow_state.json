@@ -1,0 +1,47 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "6964a7acc57d451439d55eb1",
+      "name": "Lead Finder Agent",
+      "type": "Single",
+      "status": "created",
+      "response_schema_file": "response_schemas/lead_finder_agent_response.json"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "lead_finder_agent",
+        "type": "Agent",
+        "label": "Lead Finder Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6964a7acc57d451439d55eb1"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Lead Profiles",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "lead_finder_agent"
+      },
+      {
+        "source": "lead_finder_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "created_at": "2026-01-12T00:00:00Z",
+  "status": "complete"
+}

@@ -1,0 +1,23 @@
+{
+  "agent_name": "Lead Finder Agent",
+  "agent_id": "6964a7acc57d451439d55eb1",
+  "test_message": "Find leads at Anthropic",
+  "expected_purpose": "parser",
+  "timestamp": "2026-01-12T07:50:53.008855",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "leads": [],
+      "total_count": 0,
+      "search_query": "organization_name: Anthropic",
+      "error_message": "Apollo API failed or is currently unavailable. No leads could be retrieved."
+    },
+    "metadata": {
+      "agent_name": "Lead Finder Agent",
+      "timestamp": "2024-06-10T18:47:47Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"leads\": [],\n    \"total_count\": 0,\n    \"search_query\": \"organization_name: Anthropic\",\n    \"error_message\": \"Apollo API failed or is currently unavailable. No leads could be retrieved.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Lead Finder Agent\",\n    \"timestamp\": \"2024-06-10T18:47:47Z\"\n  }\n}"
+}
